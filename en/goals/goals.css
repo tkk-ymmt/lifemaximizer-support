@@ -17,7 +17,7 @@ body {
   background: radial-gradient(ellipse at 75% 62%, #d1c0f7 0%, transparent 55%),
               linear-gradient(155deg, #faf9ff 2%, #e9e1ff 64%, #dacbfb);
 }
-.page { width: min(88%, 1040px); margin-inline: auto; position: relative; }
+.page { width: min(88%, 1040px); margin-inline: auto; }
 main {
   display: grid;
   grid-template-columns: 56% 44%;
@@ -54,9 +54,7 @@ a:focus-visible { outline: 3px solid #642085; outline-offset: 5px; }
 .detail, footer { font-size: 14px; color: #4e435f; }
 .preview {
   width: min(84%, max(290px, 36svh));
-  position: relative;
   justify-self: center;
-  margin-left: 10%;
 }
 .screen {
   display: block;
@@ -65,14 +63,6 @@ a:focus-visible { outline: 3px solid #642085; outline-offset: 5px; }
   border: 5px solid #151416;
   border-radius: 15.5% / 7.25%;
   box-shadow: 0 0 0 2px #77727c, 0 0 0 3px #221e25, 0 26px 48px -15px #45256780;
-}
-.books {
-  position: absolute;
-  width: min(16%, 21svh);
-  height: auto;
-  right: 34%;
-  top: calc(50% + min(14vw, 16svh) - 39px);
-  filter: drop-shadow(0 14px 11px #37224e47);
 }
 footer {
   min-height: 78px;
@@ -107,7 +97,6 @@ nav a { color: inherit; line-height: 44px; text-underline-offset: 3px; }
   .download img { width: 168px; height: 56px; }
   .detail { font-size: 13px; }
   .preview { margin: 32px auto 0; width: min(79%, 322px); }
-  .limit { display: flex; align-items: center; gap: 18px; text-align: left; max-width: 340px; }
-  .books { position: static; width: 27%; filter: drop-shadow(0 6px 5px #37224e30); }
+  footer p { max-width: 340px; text-wrap: balance; }
   footer { flex-direction: column; gap: 12px; padding: 24px 6px; }
 }
